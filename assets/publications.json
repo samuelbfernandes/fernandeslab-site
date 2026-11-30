@@ -2,14 +2,21 @@
   "author": "Samuel B. Fernandes",
   "scholar_id": "aR0shJYAAAAJ",
   "scholar_url": "https://scholar.google.com/citations?user=aR0shJYAAAAJ&hl=en",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source": "serpapi",
   "metrics": {
-    "citations": 1227,
+    "citations": 1242,
     "h_index": 16,
     "i10_index": 21
   },
   "publications": [
+    {
+      "title": "H2-opt: A novel self-supervised algorithm to mine high-throughput phenotyping data for genetically-driven traits",
+      "authors": "S Ivanovic, E Sacks, SB Fernandes, AE Lipka, ADB Leakey, M El-Kebir",
+      "venue": "Computers and Electronics in Agriculture 258, 112684, 2027",
+      "year": 2027,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aR0shJYAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aR0shJYAAAAJ:P5F9QuxV20EC"
+    },
     {
       "title": "Reduced tillage and cover crop treatment effects on growing-season greenhouse gas emissions from a soybean-corn rotation on silt-loam soil in southeast Arkansas",
       "authors": "J Brye, KR Brye, D Della Lunga, L Escalante Ortiz, L Gwaltney, M Daniels, ...",
@@ -212,13 +219,6 @@
       "venue": "Agricultural Sciences 15 (9), 1035, 2024",
       "year": 2024,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aR0shJYAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aR0shJYAAAAJ:4JMBOYKVnBMC"
-    },
-    {
-      "title": "A novel strategy to predict clonal composites by jointly modeling spatial variation and genetic competition",
-      "authors": "FM Ferreira, SFS Chaves, LL Bhering, RS Alves, EK Takahashi, JE Sousa, ...",
-      "venue": "Forest Ecology and Management 548, 121393, 2023",
-      "year": 2023,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aR0shJYAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aR0shJYAAAAJ:ZeXyd9-uunAC"
     }
   ]
 }
